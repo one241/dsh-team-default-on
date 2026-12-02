@@ -42,7 +42,7 @@ gh repo clone one241/dsh-team-default-on
 # ~/.dsh/profiles/<profile>/cordis.patch.yml
 - insert:
     - id: team-default-on
-      name: '@local/dsh-team-default-on'
+      name: 'dsh-team-default-on'
 ```
 
 并把本目录 link 进 profile 的 `dependencies`（`link:/path/to/dsh-team-default-on`）。

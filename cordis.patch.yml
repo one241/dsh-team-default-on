@@ -1,4 +1,4 @@
 # Insert one Host plugin row that turns Agent Teams on for new root Sessions.
 - insert:
     - id: team-default-on
-      name: '@local/dsh-team-default-on'
+      name: 'dsh-team-default-on'
