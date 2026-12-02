@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "团队默认开启",
+    "description": "每个新建会话自动开启「智能体团队协作」，不用每次手动点。只影响新建的根会话：旧会话保持原来的选择，某个会话里手动关掉也就一直是关的。关掉本插件即恢复原样——新会话默认关闭、需要手动开启。 Automatically enables Agent Teams for every new Session; turn the plugin off to restore the manual switch."
+  }
+}

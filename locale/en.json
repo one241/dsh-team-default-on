@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Team default on",
+    "description": "Automatically enables Agent Teams for every new root Session, so the model menu already shows it on. Existing Sessions keep their own choice, and switching Teams off inside one Session stays off. Turn this plugin off to restore the manual switch."
+  }
+}
